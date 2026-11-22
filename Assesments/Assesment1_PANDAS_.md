@@ -40,4 +40,27 @@ https://github.com/PokaYoke-Anootosh/Poka_Yoke_Data_Factory.git
 
 * **Question 4.1:** Group the dataset by `"Region"` and calculate the **total sum** of the `"Grand Total"` column for each region.
 
-* **Question 4.2:** Create a multi-level summary table grouped by both `"Region"` and `"Risk Category"`, calculating both the **total sum** and the **average (mean)** of the `"Grand Total"` outstanding balances.
+* **Question 4.2:** Create a multi-level summary table grouped by both `"Region"` and `"Risk Category"`, calculating both the **total sum** and the **average (mean)** of the `"Grand Total"` outstanding balances. 
+
+---
+
+## Section 5: Data Slicing & Auditing 
+
+* **Question 5.1:** Positional Audit Sampling 
+
+**Business Context:** External compliance regulators require a deterministic spot-check of the initial transaction log.
+
+**Task:** Extract a clean sub-matrix consisting strictly of the first 15 records in the portfolio ledger, but truncate the view horizontally so that metadata fields prior to the company identifier and fields beyond the secondary shipping location are excluded.
+
+* **Question 5.2:** Regional Risk Profiling 
+
+**Business Context:** The regional credit committee needs a targeted audit of high-exposure accounts operating within the APAC corridor, restricted strictly to accounts flagged with elevated risk levels.
+
+**Task:** Isolate all customer ledger entries originating from the "APAC" theater that carry an explicit "HIGH" risk classification. Your final view must only expose the customer's corporate title, risk classification, and their total financial exposure.
+
+* **Question 5.3:** Targeted Portfolio Remediation
+
+**Business Context:** Accounts receivable policy mandates that any single invoice with a grand total balance exceeding $100,000 must be programmatically tagged for expedited executive review.
+
+**Task:** Programmatically target all rows in the ledger where the grand total exceeds $100,000 and dynamically inject or update a "Review Status" attribute to flag them as "Priority Audit". Confirm the exact count of accounts impacted by this rule.
+
