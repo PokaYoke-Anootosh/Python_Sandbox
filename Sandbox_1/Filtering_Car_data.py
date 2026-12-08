@@ -26,6 +26,9 @@ Car_Inventory_DF["Price"] = Car_Inventory_DF["Price"].str.replace(
 # Plotting the price column on a line chart - 
 print(Car_Inventory_DF["Price"].plot())
 
-
+# Plotting the price column with X and Y axis labels and title -
+print(Car_Inventory_DF["Price"].plot(kind='line', title= 'Car prices', 
+                               xlabel = 'Cars', 
+                               ylabel = 'Price in USD'))
 
 
